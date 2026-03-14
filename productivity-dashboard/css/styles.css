@@ -7,17 +7,38 @@
 }
 
 body {
-    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    /* KODE ASLI*/
+    /* font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
     color: #333;
     line-height: 1.6;
-    min-height: 100vh;
+    min-height: 100vh; */
+
+    /* KODE BARU */
+    background: linear-gradient(135deg, #1a1a2e, #16213e);
+    color: #e0e0e0;
+    font-family: 'Segoe UI', sans-serif;
 }
 
 .container {
-    max-width: 900px;
+    /* KODE ASLI */
+    /* max-width: 900px;
     margin: 0 auto;
-    padding: 2rem 1.5rem;
+    padding: 2rem 1.5rem; */
+
+    /* KODE BARU */
+    background: #1f1f3a;
+    border-radius: 15px;
+    padding: 2rem 1.5rem;;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    margin: 0 auto;
+    max-width: 900px;
+}
+section{
+    background: #2a2a4d;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
 }
 
 /* Greeting Section */

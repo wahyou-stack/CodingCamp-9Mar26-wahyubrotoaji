@@ -95,10 +95,11 @@ const GreetingModule = (() => {
     let greetingEl, dateEl, timeEl;
 
     const getGreeting = (hour) => {
-        if (hour >= 5 && hour <= 11) return "Good Morning";
-        if (hour >= 12 && hour <= 16) return "Good Afternoon";
-        if (hour >= 17 && hour <= 20) return "Good Evening";
-        return "Good Night";
+        if (hour >= 5 && hour <= 11) return "Sugeng Enjang";
+        if (hour >= 12 && hour <= 16) return "Sugeng Siang";
+        if (hour >= 17 && hour <= 20) return "Sugeng Sonten";
+        return "Sugeng Dalu";
+
     };
 
     const formatDate = (date) => {
